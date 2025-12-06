@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mangana Primary &amp; Secondary School</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Mangana Primary &amp; Secondary School</h1>
+    <p>Manyinga District • P.O. Box 14002</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#admin">Administration</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="card">
+      <h2>Search Student Results</h2>
+      <div class="search-row">
+        <input id="searchStudentNumber" placeholder="Enter student number" />
+        <button id="searchBtn">Search</button>
+        <button id="downloadPdfBtn">Download PDF</button>
+      </div>
+      <div id="resultArea"></div>
+    </section>
+
+    <section id="announcements" class="card">
+      <h2>Announcements</h2>
+      <div id="announcementsList"></div>
+    </section>
+
+    <section id="admin" class="card">
+      <h2>Administration / Teacher Login</h2>
+      <div class="login">
+        <input id="username" placeholder="Username" />
+        <input id="password" type="password" placeholder="Password" />
+        <button id="loginBtn">Login</button>
+      </div>
+      <div id="adminArea" style="display:none;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© Mangana Primary & Secondary • Manyinga District • P.O. Box 14002</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

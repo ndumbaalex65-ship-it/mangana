@@ -1,0 +1,14 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f5f7fb;color:#111}
+.site-header{background:#0b5; padding:18px;color:#003;border-bottom:4px solid #083}
+.site-header h1{margin:0}
+.site-header nav{margin-top:8px}
+.site-header nav a{margin-right:12px;color:#003;text-decoration:none;font-weight:600}
+main{max-width:900px;margin:20px auto;padding:0 12px}
+.card{background:#fff;padding:18px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06);margin-bottom:16px}
+.search-row{display:flex;gap:8px}
+.search-row input{flex:1;padding:8px;border-radius:6px;border:1px solid #ddd}
+.search-row button{padding:8px 12px;border-radius:6px;border:0;background:#0a7;color:#fff}
+#resultArea{margin-top:12px}
+.login input{display:block;margin-bottom:8px;padding:8px;width:100%;border:1px solid #ddd;border-radius:6px}
+footer{text-align:center;padding:12px;margin-top:12px}
+
